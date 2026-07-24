@@ -180,10 +180,3 @@ Possible enhancements include:
 - Reranking retrieved results using cross-encoder models.
 
 ---
-
-## Author
-
-**Boddu Murali Krishna**
-
-- GitHub: https://github.com/Muralikrishna019
-- LinkedIn: https://www.linkedin.com/in/murali-krishna-boddu-a1026a291
