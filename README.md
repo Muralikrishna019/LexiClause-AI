@@ -131,26 +131,16 @@ A React interface allows users to:
 
 ## Repository Structure
 
-```
+```text
 LexiClause-AI/
 │
-├── backend/
-│   ├── api/
-│   ├── embedding/
-│   ├── retrieval/
-│   └── main.py
-│
-├── frontend/
-│
-├── data/
-│
-├── requirements.txt
-│
-├── README.md
-│
-└── screenshots/
+├── app.py                 
+├── index.html             
+├── clauses.csv            
+├── master_clauses.csv     
+├── requirements.txt       
+└── README.md              
 ```
-
 ---
 
 ## Technologies Used
